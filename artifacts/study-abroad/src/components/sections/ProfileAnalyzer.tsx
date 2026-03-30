@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { AnimatedSection } from '../ui/AnimatedSection';
-import { Sparkles, Loader2, ArrowRight, TrendingUp, Target, Euro } from 'lucide-react';
+import { Sparkles, Loader2, ArrowRight, TrendingUp, Target, Euro, CheckCircle2 } from 'lucide-react';
 
 export function ProfileAnalyzer() {
   const [isAnalyzing, setIsAnalyzing] = useState(false);
