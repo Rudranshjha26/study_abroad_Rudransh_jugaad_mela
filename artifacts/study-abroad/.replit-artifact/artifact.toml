@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "StudyAbroad - Plan Your Journey"
+version = "1.0.0"
+id = "artifacts/study-abroad"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24455
+
+[services.development]
+run = "pnpm --filter @workspace/study-abroad run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/study-abroad", "run", "build" ]
+publicDir = "artifacts/study-abroad/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24455"
+BASE_PATH = "/"

@@ -1,0 +1,14 @@
+packages:
+  "framer-motion": "For premium smooth scroll reveals, parallax, and interactive component animations required by the design spec."
+
+images:
+  - path: "artifacts/study-abroad/public/images/wiso-mascot.png"
+    description: "A high-quality, cute, modern 3D rendered mascot of a wise owl named 'Wiso'. The owl is wearing a graduation cap, has large friendly eyes, and is holding a tiny globe. The color palette should feature deep premium blue and clean white. It should have a transparent or pure white background, suitable for floating over a webpage hero section."
+    aspect_ratio: "1:1"
+  - path: "artifacts/study-abroad/public/images/testimonial-avatar.png"
+    description: "A professional, friendly looking Indian student standing in a European city square, smiling. High quality portrait photograph, blurred background."
+    aspect_ratio: "1:1"
+
+notes:
+  - This is a static frontend, no real backend API is called.
+  - Framer Motion is heavily relied upon for the premium feel.

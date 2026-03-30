@@ -1,0 +1,169 @@
+Create a modern, clean, and visually appealing one-page website prototype for a platform that helps students plan their journey to study abroad independently without relying on consultants.
+
+The tone should feel trustworthy, empowering, and slightly bold — like we are breaking the myth that students need consultants. The design should be minimal, premium, and student-friendly, using a blue and white color palette with good spacing, smooth sections, and card-based layout.
+
+IMPORTANT:
+The platform is currently focused on one country internally (Germany), but DO NOT mention this in the main heading or branding. The homepage should feel like a global “study abroad platform” that can expand in the future.
+
+---
+
+SECTION 1: HERO SECTION
+Heading:
+“Plan Your Study Abroad Journey — Without Consultants”
+
+Subheading:
+Step-by-step guidance, real costs, verified information, and complete independence.
+
+CTA Button:
+“Analyze My Profile”
+
+Background: Students studying abroad / university vibe.
+
+---
+
+SECTION 2: PROFILE ANALYZER (Interactive Feel)
+Create a form UI (even if not functional) with:
+
+* 12th Percentage
+* Graduation Percentage
+* Budget (INR)
+* IELTS Score / Not Given
+* Field of Study
+
+Button:
+“Generate My Plan”
+
+After clicking, show a result card:
+
+Recommended Path: Public Universities in Europe
+Admission Chances: Moderate (60–75%)
+Estimated Cost: ₹10–15 Lakhs
+Advice: Improve IELTS to 6.5+ and apply to multiple universities
+
+Make it look like an AI-generated response.
+
+---
+
+SECTION 3: STEP-BY-STEP ROADMAP
+Create a clean timeline showing:
+
+Month 1–2: Research courses and prepare for IELTS
+Month 3–4: Give IELTS and shortlist universities
+Month 5–6: Apply through Uni-Assist or university portals
+Month 6–7: Receive admission letters
+Month 7–8: Open Blocked Account and complete APS verification
+Month 8–9: Apply for visa
+Month 10: Book flight and arrange accommodation
+
+---
+
+SECTION 4: UNIVERSITIES (Show 3 Cards Only)
+Include:
+
+* Technical University of Munich
+* RWTH Aachen University
+* University of Stuttgart
+
+Each card should show:
+
+* Tuition Fees (mostly free/public)
+* IELTS requirement (~6.5)
+* Application deadlines
+* Field strengths
+
+---
+
+SECTION 5: COMPLETE COST BREAKDOWN (VERY IMPORTANT)
+Create a detailed and transparent breakdown including EVERYTHING:
+
+* Tuition Fees: €0 (public universities)
+* Living Cost: €850–1000/month
+* Blocked Account: €11,208
+* IELTS Exam: ₹16,000 approx
+* APS Verification: ₹18,000 approx
+* Application Fees (Uni-Assist etc.): ₹5,000–15,000
+* Visa Fee: €75
+* Health Insurance: €120/month
+* Flight Tickets: ₹40,000–80,000
+* Initial Setup + Shopping: ₹50,000–1,00,000
+
+Final summary:
+Total Estimated Cost: ₹12–18 Lakhs
+
+---
+
+SECTION 6: ELIGIBILITY + REQUIREMENTS (VERY DETAILED)
+
+Explain clearly in paragraph form:
+
+To study in Germany, students must typically have 13 years of education. Indian students with only 12 years may need to complete a Studienkolleg (foundation year) before starting a bachelor’s degree. For admission into top programs, strong academic scores are required, and for Indian students applying through engineering pathways, a good rank in competitive exams like JEE Advanced can strengthen eligibility.
+
+For master’s programs, a relevant bachelor’s degree is required. English proficiency tests like IELTS (usually 6.0–6.5+) are mandatory. APS (Academic Evaluation Centre) verification is compulsory for Indian students and must be completed before visa application. Documents like SOP, transcripts, passport, and sometimes LORs are also required.
+
+Make this section informative and easy to understand.
+
+---
+
+SECTION 7: REALITY CHECK (IMPORTANT TRUST SECTION)
+
+Title:
+“What No One Tells You”
+
+Include:
+
+* Finding accommodation is very difficult
+* German bureaucracy is slow and time-consuming
+* Students must handle everything independently
+* Part-time jobs are not guaranteed
+* Cultural and weather adjustment can be challenging
+
+---
+
+SECTION 8: ACCOMMODATION GUIDE
+
+Explain:
+
+* Student dorms (cheap but limited)
+* Shared apartments (WG)
+* Platforms like WG-Gesucht and Studentenwerk
+
+Tip:
+Start searching at least 2–3 months before arrival.
+
+---
+
+SECTION 9: CALL SUPPORT
+
+Text:
+“Still confused? Talk to an expert.”
+
+Button:
+“Book a Guidance Call”
+
+Subtext:
+No upselling. Just honest answers.
+
+---
+
+SECTION 10: STUDENT EXPERIENCE
+
+Add a testimonial:
+
+“I thought going abroad would be simple, but managing everything alone was challenging. Having a clear roadmap would have saved me months.”
+— Indian Student in Europe
+
+---
+
+DESIGN INSTRUCTIONS:
+
+* Use modern fonts (clean, minimal)
+* Add icons for sections
+* Use card layouts and spacing
+* Add smooth scrolling feel
+* Keep UI intuitive and not cluttered
+* Make it feel like a real product, not a school project
+
+---
+
+GOAL:
+This is a prototype for a startup idea that aims to make students independent and reduce reliance on consultants. The UI/UX should feel real, scalable, and impactful.
