@@ -94,9 +94,12 @@ export function MascotIntro() {
             initial={{ opacity: 0, scale: 0.8, x: 20 }}
             animate={{ opacity: 1, scale: 1, x: 0 }}
             transition={{ delay: 0.3, type: 'spring', stiffness: 300, damping: 20 }}
-            className="pointer-events-auto relative bg-white rounded-3xl rounded-br-none shadow-2xl border border-blue-100 p-5 mb-4 flex-1"
-            style={{ minWidth: 240 }}
+            className="pointer-events-auto relative bg-white rounded-3xl rounded-br-none shadow-2xl border border-indigo-100 p-5 mb-4 flex-1 overflow-hidden"
+            style={{ minWidth: 248, boxShadow: '0 20px 50px -10px rgba(79,70,229,0.25), 0 4px 16px -4px rgba(0,0,0,0.08)' }}
           >
+            {/* Gradient header strip */}
+            <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-indigo-500 via-violet-500 to-cyan-400 rounded-t-3xl" />
+
             {/* Close button */}
             <button
               onClick={handleDismiss}
@@ -136,8 +139,8 @@ export function MascotIntro() {
                   onClick={handleNext}
                   className={`mt-4 w-full py-2.5 rounded-xl font-bold text-sm transition-all duration-200 active:scale-95 ${
                     isLast
-                      ? 'bg-gradient-to-r from-primary to-accent text-white shadow-lg shadow-primary/30 hover:shadow-primary/50'
-                      : 'bg-primary/10 text-primary hover:bg-primary/20'
+                      ? 'bg-gradient-to-r from-indigo-500 via-violet-500 to-cyan-500 text-white shadow-lg shadow-indigo-300/50 hover:shadow-indigo-400/60 hover:scale-[1.02]'
+                      : 'bg-gradient-to-r from-indigo-50 to-violet-50 text-indigo-600 border border-indigo-100 hover:from-indigo-100 hover:to-violet-100'
                   }`}
                 >
                   {isLast ? "🚀 Let's Start!" : 'Next →'}
@@ -165,10 +168,10 @@ export function MascotIntro() {
           >
             <div className="relative">
               <img
-                src={`${import.meta.env.BASE_URL}images/wiso-mascot-transparent.png`}
+                src={`${import.meta.env.BASE_URL}images/wiso-v2.png`}
                 alt="Wiso the Owl"
                 className="w-28 h-28 object-contain"
-                style={{ filter: 'drop-shadow(0 8px 24px rgba(30,64,175,0.35))' }}
+                style={{ filter: 'drop-shadow(0 8px 28px rgba(99,60,240,0.45)) drop-shadow(0 2px 8px rgba(6,182,212,0.3))' }}
                 draggable={false}
               />
               {/* Emoji expression bubble */}

@@ -54,53 +54,53 @@
 }
 
 :root {
-  --background: 0 0% 100%;
-  --foreground: 221 39% 11%;
-  
+  --background: 240 20% 99%;
+  --foreground: 230 35% 10%;
+
   --card: 0 0% 100%;
-  --card-foreground: 221 39% 11%;
-  --card-border: 214 32% 91%;
+  --card-foreground: 230 35% 10%;
+  --card-border: 230 20% 90%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 221 39% 11%;
-  --popover-border: 214 32% 91%;
+  --popover-foreground: 230 35% 10%;
+  --popover-border: 230 20% 90%;
 
-  /* Primary: Deep Blue #1a56db */
-  --primary: 221 79% 48%;
+  /* Primary: Vibrant Indigo #4F46E5 */
+  --primary: 245 75% 58%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary: Light Blue/Gray */
-  --secondary: 210 20% 96%;
-  --secondary-foreground: 221 39% 11%;
+  /* Secondary: Soft lavender-white */
+  --secondary: 245 40% 96%;
+  --secondary-foreground: 245 40% 25%;
 
   /* Muted */
-  --muted: 210 20% 98%;
-  --muted-foreground: 217 19% 27%;
+  --muted: 240 25% 97%;
+  --muted-foreground: 230 15% 40%;
 
-  /* Accent: Electric Blue #3b82f6 */
-  --accent: 217 91% 60%;
+  /* Accent: Electric cyan-blue #06B6D4 */
+  --accent: 189 94% 43%;
   --accent-foreground: 0 0% 100%;
 
-  --destructive: 0 84% 60%;
+  --destructive: 4 86% 58%;
   --destructive-foreground: 0 0% 100%;
 
-  --success: 160 84% 39%;
-  --warning: 43 96% 50%;
+  --success: 152 76% 40%;
+  --warning: 38 92% 50%;
 
-  --border: 214 32% 91%;
-  --input: 214 32% 91%;
-  --ring: 221 79% 48%;
+  --border: 230 20% 90%;
+  --input: 230 20% 90%;
+  --ring: 245 75% 58%;
 
   --app-font-sans: 'Inter', sans-serif;
   --app-font-display: 'Poppins', sans-serif;
-  
-  --radius: 0.75rem;
 
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.05);
-  --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.05), 0 8px 10px -6px rgb(0 0 0 / 0.05);
-  --shadow-xl: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+  --radius: 0.875rem;
+
+  --shadow-sm: 0 1px 3px 0 rgb(79 70 229 / 0.06);
+  --shadow: 0 4px 12px -2px rgb(79 70 229 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.04);
+  --shadow-md: 0 10px 24px -4px rgb(79 70 229 / 0.10), 0 4px 8px -4px rgb(0 0 0 / 0.05);
+  --shadow-lg: 0 20px 40px -8px rgb(79 70 229 / 0.12), 0 8px 16px -8px rgb(0 0 0 / 0.06);
+  --shadow-xl: 0 30px 60px -12px rgb(79 70 229 / 0.20);
 }
 
 @layer base {

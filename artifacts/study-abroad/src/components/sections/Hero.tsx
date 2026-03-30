@@ -40,12 +40,13 @@ export function Hero() {
   };
 
   return (
-    <div className="relative min-h-[100svh] flex items-center overflow-hidden bg-gradient-to-br from-[#0f172a] via-[#1e3a8a] to-[#1e40af] pt-20">
+    <div className="relative min-h-[100svh] flex items-center overflow-hidden bg-gradient-to-br from-[#0c0a1d] via-[#1e1b4b] to-[#2e2199] pt-20">
       
       {/* Abstract Background Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-[20%] left-[10%] w-[500px] h-[500px] bg-blue-500/20 rounded-full blur-[120px] mix-blend-screen" />
-        <div className="absolute bottom-[10%] right-[10%] w-[600px] h-[600px] bg-accent/20 rounded-full blur-[150px] mix-blend-screen" />
+        <div className="absolute top-[15%] left-[5%] w-[600px] h-[600px] bg-violet-600/25 rounded-full blur-[130px] mix-blend-screen" />
+        <div className="absolute bottom-[5%] right-[5%] w-[700px] h-[700px] bg-cyan-500/20 rounded-full blur-[160px] mix-blend-screen" />
+        <div className="absolute top-[50%] left-[50%] w-[400px] h-[400px] bg-indigo-500/15 rounded-full blur-[100px] mix-blend-screen -translate-x-1/2 -translate-y-1/2" />
         
         {/* Subtle grid pattern */}
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNykiLz48L3N2Zz4=')] [mask-image:linear-gradient(to_bottom,white,transparent)]" />
@@ -76,7 +77,7 @@ export function Hero() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: typedText.length >= 30 ? 1 : 0 }}
                 transition={{ duration: 0.6 }}
-                className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-accent"
+                className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-violet-300 to-fuchsia-300"
               >
                 Without Consultants.
               </motion.span>
@@ -131,10 +132,10 @@ export function Hero() {
               
               {/* The Mascot */}
               <img 
-                src={`${import.meta.env.BASE_URL}images/wiso-mascot-transparent.png`}
+                src={`${import.meta.env.BASE_URL}images/wiso-v2.png`}
                 alt="Wiso the Wise Owl Mascot" 
                 className="relative z-10 w-[400px] h-auto object-contain animate-float"
-                style={{ filter: 'drop-shadow(0 0 40px rgba(59,130,246,0.6))' }}
+                style={{ filter: 'drop-shadow(0 0 50px rgba(139,92,246,0.7)) drop-shadow(0 0 20px rgba(6,182,212,0.4))' }}
               />
 
               {/* Speech Bubble */}
