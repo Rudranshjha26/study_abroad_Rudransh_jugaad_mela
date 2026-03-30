@@ -1,9 +1,39 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, ChevronDown, CheckCircle2 } from 'lucide-react';
 import { AnimatedSection } from '../ui/AnimatedSection';
 
+// Typewriter using useRef counter — safe in React 18 StrictMode
+function useTypewriter(text: string, speed = 35) {
+  const [displayText, setDisplayText] = useState('');
+  const indexRef = useRef(0);
+  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+
+  useEffect(() => {
+    indexRef.current = 0;
+    setDisplayText('');
+    if (timerRef.current) clearInterval(timerRef.current);
+
+    timerRef.current = setInterval(() => {
+      if (indexRef.current < text.length) {
+        // Use substring of the source string — no closure capture issues
+        setDisplayText(text.substring(0, indexRef.current + 1));
+        indexRef.current += 1;
+      } else {
+        if (timerRef.current) clearInterval(timerRef.current);
+      }
+    }, speed);
+
+    return () => {
+      if (timerRef.current) clearInterval(timerRef.current);
+    };
+  }, [text, speed]);
+
+  return displayText;
+}
+
 export function Hero() {
+  const typedText = useTypewriter("Plan Your Study Abroad Journey", 35);
 
   const scrollToAnalyzer = () => {
     document.querySelector('#analyzer')?.scrollIntoView({ behavior: 'smooth' });
@@ -36,18 +66,21 @@ export function Hero() {
               The Independent Way to Study in Europe
             </motion.div>
             
-            <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, ease: 'easeOut' }}
-              className="text-5xl sm:text-6xl lg:text-7xl font-display font-bold text-white leading-[1.1] mb-6"
-            >
-              Plan Your Study Abroad Journey
-              <br/>
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-accent">
-                Without Consultants.
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-display font-bold text-white leading-[1.1] mb-6">
+              <span>
+                {typedText}
+                <span className="inline-block w-[3px] h-[0.85em] bg-white ml-1 align-middle animate-cursor" />
               </span>
-            </motion.h1>
+              <br/>
+              <motion.span
+                initial={{ opacity: 0 }}
+                animate={{ opacity: typedText.length >= 30 ? 1 : 0 }}
+                transition={{ duration: 0.6 }}
+                className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-accent"
+              >
+                Without Consultants.
+              </motion.span>
+            </h1>
             
             <AnimatedSection delay={0.4}>
               <p className="text-lg sm:text-xl text-blue-100/90 mb-10 max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">

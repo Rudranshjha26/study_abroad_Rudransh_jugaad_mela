@@ -147,6 +147,15 @@
   animation: blink 4s infinite;
 }
 
+@keyframes cursor-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.animate-cursor {
+  animation: cursor-blink 1s step-end infinite;
+}
+
 /* Glassmorphism utilities */
 .glass-panel {
   @apply bg-white/70 backdrop-blur-lg border border-white/40 shadow-xl shadow-blue-900/5;

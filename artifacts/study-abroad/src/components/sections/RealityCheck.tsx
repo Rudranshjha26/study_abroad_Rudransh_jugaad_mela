@@ -60,8 +60,11 @@ export function RealityCheck() {
           <AnimatedSection delay={0.5} className="md:col-span-2 lg:col-span-1 bg-gradient-to-br from-primary/20 to-accent/20 border border-primary/30 p-6 rounded-2xl flex flex-col justify-center text-center items-center">
             <h3 className="text-xl font-bold text-white mb-2">Still Ready?</h3>
             <p className="text-blue-200 text-sm mb-4">If you can handle these, you will thrive in Germany and get a world-class education for free.</p>
-            <button className="px-6 py-2 bg-primary hover:bg-accent text-white rounded-lg font-medium transition-colors text-sm w-full">
-              Yes, I'm Ready
+            <button
+              onClick={() => document.querySelector('#analyzer')?.scrollIntoView({ behavior: 'smooth' })}
+              className="px-6 py-2 bg-primary hover:bg-accent text-white rounded-lg font-medium transition-colors text-sm w-full cursor-pointer"
+            >
+              Yes, I'm Ready — Analyze My Profile →
             </button>
           </AnimatedSection>
         </div>
