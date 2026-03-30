@@ -1,30 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, ChevronDown, CheckCircle2 } from 'lucide-react';
 import { AnimatedSection } from '../ui/AnimatedSection';
 
-// Simple Typing Effect Hook
-function useTypewriter(text: string, speed = 50) {
-  const [displayText, setDisplayText] = useState('');
-
-  useEffect(() => {
-    let i = 0;
-    const timer = setInterval(() => {
-      if (i < text.length) {
-        setDisplayText((prev) => prev + text.charAt(i));
-        i++;
-      } else {
-        clearInterval(timer);
-      }
-    }, speed);
-    return () => clearInterval(timer);
-  }, [text, speed]);
-
-  return displayText;
-}
-
 export function Hero() {
-  const typedHeading = useTypewriter("Plan Your Study Abroad Journey", 25);
 
   const scrollToAnalyzer = () => {
     document.querySelector('#analyzer')?.scrollIntoView({ behavior: 'smooth' });
@@ -57,13 +36,18 @@ export function Hero() {
               The Independent Way to Study in Europe
             </motion.div>
             
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-display font-bold text-white leading-[1.1] mb-6 min-h-[140px] sm:min-h-[160px] lg:min-h-[220px]">
-              {typedHeading}
+            <motion.h1
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: 'easeOut' }}
+              className="text-5xl sm:text-6xl lg:text-7xl font-display font-bold text-white leading-[1.1] mb-6"
+            >
+              Plan Your Study Abroad Journey
               <br/>
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-accent">
                 Without Consultants.
               </span>
-            </h1>
+            </motion.h1>
             
             <AnimatedSection delay={0.4}>
               <p className="text-lg sm:text-xl text-blue-100/90 mb-10 max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">

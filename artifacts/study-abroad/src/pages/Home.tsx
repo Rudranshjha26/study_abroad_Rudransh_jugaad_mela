@@ -6,6 +6,7 @@ import { Timeline } from '@/components/sections/Timeline';
 import { Universities } from '@/components/sections/Universities';
 import { Costs } from '@/components/sections/Costs';
 import { RealityCheck } from '@/components/sections/RealityCheck';
+import { Accommodation } from '@/components/sections/Accommodation';
 import { Testimonial } from '@/components/sections/Testimonial';
 import { CallCTA } from '@/components/sections/CallCTA';
 import { Footer } from '@/components/sections/Footer';
@@ -21,6 +22,7 @@ export default function Home() {
         <Universities />
         <Costs />
         <RealityCheck />
+        <Accommodation />
         <Testimonial />
         <CallCTA />
       </main>

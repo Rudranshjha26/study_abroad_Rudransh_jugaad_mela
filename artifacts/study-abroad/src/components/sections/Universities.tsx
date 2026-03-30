@@ -1,34 +1,46 @@
 import React from 'react';
 import { AnimatedSection } from '../ui/AnimatedSection';
-import { ExternalLink, Star, Award, BookOpen } from 'lucide-react';
+import { ExternalLink, Award, BookOpen, Calendar, Globe } from 'lucide-react';
 
 const universities = [
   {
     name: "Technical University of Munich",
-    location: "Munich, Germany",
+    short: "TUM",
+    location: "Munich, Bavaria",
     rank: "QS World #37",
     tuition: "€0 / semester",
-    reqs: "IELTS 6.5+, Strong Academics",
+    ielts: "6.5+",
+    deadline: "May 31 (Summer) · Nov 30 (Winter)",
     tags: ["Engineering", "Computer Science", "Physics"],
-    color: "from-blue-600 to-indigo-700"
+    color: "from-blue-600 to-indigo-700",
+    website: "https://www.tum.de/en/",
+    applyLink: "https://www.tum.de/en/studies/applying"
   },
   {
     name: "RWTH Aachen University",
-    location: "Aachen, Germany",
+    short: "RWTH",
+    location: "Aachen, North Rhine-Westphalia",
     rank: "Top Engineering School",
     tuition: "€0 / semester",
-    reqs: "IELTS 6.0+, GRE/GATE (sometimes)",
-    tags: ["Mechanical", "Automotive", "Electrical"],
-    color: "from-emerald-500 to-teal-700"
+    ielts: "6.0+",
+    deadline: "Mar 15 (Summer) · Sep 15 (Winter)",
+    tags: ["Mechanical Eng.", "Automotive", "Electrical Eng."],
+    color: "from-emerald-500 to-teal-700",
+    website: "https://www.rwth-aachen.de/go/id/a/?lidx=1",
+    applyLink: "https://www.rwth-aachen.de/go/id/b/?lidx=1"
   },
   {
-    name: "TU Berlin",
-    location: "Berlin, Germany",
+    name: "University of Stuttgart",
+    short: "USTUTT",
+    location: "Stuttgart, Baden-Württemberg",
     rank: "Excellence Initiative",
     tuition: "€0 / semester",
-    reqs: "IELTS 6.5+, 70%+ in Bachelors",
-    tags: ["Architecture", "Data Science", "Urban Dev"],
-    color: "from-amber-500 to-orange-600"
+    ielts: "6.5+",
+    deadline: "Apr 30 (Summer) · Oct 31 (Winter)",
+    tags: ["Architecture", "Automotive Eng.", "Natural Sciences"],
+    color: "from-amber-500 to-orange-600",
+    website: "https://www.uni-stuttgart.de/en/",
+    applyLink: "https://www.uni-stuttgart.de/en/study/application/"
   }
 ];
 
@@ -43,13 +55,21 @@ export function Universities() {
               World-Class. <span className="text-primary">Tuition Free.</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              German public universities are consistently ranked among the world's best, yet charge zero tuition fees. Here are just a few examples.
+              German public universities are consistently ranked among the world's best, yet charge zero tuition fees. Here are three top options.
             </p>
           </AnimatedSection>
-          <AnimatedSection delay={0.2}>
-            <button className="text-primary font-semibold flex items-center gap-2 hover:gap-3 transition-all">
-              View All 100+ Universities <ExternalLink className="w-4 h-4" />
-            </button>
+          <AnimatedSection delay={0.2} className="flex flex-col gap-3 items-start md:items-end">
+            <a
+              href="https://www.daad.de/en/study-and-research-in-germany/universities/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white font-semibold text-sm hover:bg-primary/90 transition-colors shadow-md shadow-primary/20"
+            >
+              <Globe className="w-4 h-4" />
+              Search All Universities on DAAD
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+            <p className="text-xs text-muted-foreground">Official German Academic Exchange Service database</p>
           </AnimatedSection>
         </div>
 
@@ -67,22 +87,29 @@ export function Universities() {
                     <div className="inline-flex items-center gap-1 bg-white/20 backdrop-blur-sm px-2.5 py-1 rounded-md text-xs font-semibold mb-2">
                       <Award className="w-3 h-3" /> {uni.rank}
                     </div>
+                    <div className="text-2xl font-bold opacity-30">{uni.short}</div>
                   </div>
                 </div>
 
                 {/* Content */}
                 <div className="p-6 flex-grow flex flex-col">
                   <h3 className="text-xl font-bold text-foreground mb-1 group-hover:text-primary transition-colors">{uni.name}</h3>
-                  <p className="text-sm text-muted-foreground mb-6">{uni.location}</p>
+                  <p className="text-sm text-muted-foreground mb-5">{uni.location}</p>
 
-                  <div className="space-y-4 flex-grow">
+                  <div className="space-y-3 flex-grow mb-5">
                     <div className="flex justify-between items-center pb-3 border-b border-border">
                       <span className="text-sm text-muted-foreground">Tuition Fee</span>
                       <span className="font-bold text-success bg-success/10 px-2 py-0.5 rounded text-sm">{uni.tuition}</span>
                     </div>
                     <div className="flex justify-between items-center pb-3 border-b border-border">
-                      <span className="text-sm text-muted-foreground">Requirements</span>
-                      <span className="font-medium text-foreground text-sm text-right max-w-[150px]">{uni.reqs}</span>
+                      <span className="text-sm text-muted-foreground">IELTS Required</span>
+                      <span className="font-semibold text-foreground text-sm">{uni.ielts}</span>
+                    </div>
+                    <div className="pb-3 border-b border-border">
+                      <span className="text-sm text-muted-foreground flex items-center gap-1 mb-1">
+                        <Calendar className="w-3.5 h-3.5" /> Application Deadline
+                      </span>
+                      <span className="font-medium text-foreground text-sm">{uni.deadline}</span>
                     </div>
                     <div>
                       <span className="text-sm text-muted-foreground block mb-2">Top Programs</span>
@@ -94,6 +121,26 @@ export function Universities() {
                         ))}
                       </div>
                     </div>
+                  </div>
+
+                  {/* Action Buttons */}
+                  <div className="flex gap-2 mt-auto">
+                    <a
+                      href={uni.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 text-center py-2.5 rounded-xl border border-border text-sm font-semibold text-muted-foreground hover:text-primary hover:border-primary transition-colors flex items-center justify-center gap-1.5"
+                    >
+                      <Globe className="w-3.5 h-3.5" /> Official Site
+                    </a>
+                    <a
+                      href={uni.applyLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 text-center py-2.5 rounded-xl bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors flex items-center justify-center gap-1.5"
+                    >
+                      How to Apply <ExternalLink className="w-3.5 h-3.5" />
+                    </a>
                   </div>
                 </div>
               </div>
