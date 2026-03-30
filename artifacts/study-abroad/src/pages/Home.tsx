@@ -10,6 +10,7 @@ import { Accommodation } from '@/components/sections/Accommodation';
 import { Testimonial } from '@/components/sections/Testimonial';
 import { CallCTA } from '@/components/sections/CallCTA';
 import { Footer } from '@/components/sections/Footer';
+import { MascotIntro } from '@/components/MascotIntro';
 
 export default function Home() {
   return (
@@ -27,6 +28,7 @@ export default function Home() {
         <CallCTA />
       </main>
       <Footer />
+      <MascotIntro />
     </div>
   );
 }
